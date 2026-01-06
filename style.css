@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: radial-gradient(circle at bottom, #020111, #000);
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.text {
+  position: absolute;
+  top: 40%;
+  width: 100%;
+  text-align: center;
+  color: gold;
+  z-index: 10;
+}
+
+.text h1 {
+  font-size: 4rem;
+  letter-spacing: 4px;
+}
+
+.text p {
+  color: #ccc;
+  margin-top: 10px;
+}
